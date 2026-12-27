@@ -1,0 +1,464 @@
+# Anthropic / Claude
+HOST-SUFFIX,anthropic.com,all
+HOST-SUFFIX,claude.ai,all
+HOST-SUFFIX,claude.app,all
+HOST-SUFFIX,claude.com,all
+HOST-SUFFIX,claude.new,all
+HOST-SUFFIX,claude.site,all
+HOST-SUFFIX,claudeusercontent.com,all
+HOST-SUFFIX,ant.dev,all
+HOST-SUFFIX,modelcontextprotocol.com,all
+HOST-SUFFIX,modelcontextprotocol.io,all
+
+# Google AI / Gemini / NotebookLM
+HOST-SUFFIX,ai.google.dev,all
+HOST-SUFFIX,ai.studio,all
+HOST-SUFFIX,aistudio.google.com,all
+HOST-SUFFIX,bard.google.com,all
+HOST-SUFFIX,deepmind.com,all
+HOST-SUFFIX,deepmind.google,all
+HOST-SUFFIX,gemini.google,all
+HOST-SUFFIX,gemini.google.com,all
+HOST-SUFFIX,generativeai.google,all
+HOST-SUFFIX,generativelanguage.googleapis.com,all
+HOST-SUFFIX,notebooklm.google,all
+HOST-SUFFIX,notebooklm.google.com,all
+HOST-SUFFIX,gemini.gstatic.com,all
+HOST-SUFFIX,ai.dev,all
+
+# OpenAI / ChatGPT / Sora
+HOST-SUFFIX,ai.com,all
+HOST-SUFFIX,chat.com,all
+HOST-SUFFIX,chatgpt.com,all
+HOST-SUFFIX,chatgpt.livekit.cloud,all
+HOST-SUFFIX,oaistatic.com,all
+HOST-SUFFIX,oaiusercontent.com,all
+HOST-SUFFIX,openai.com,all
+HOST-SUFFIX,openaiapi-site.azureedge.net,all
+HOST-SUFFIX,openaicom.imgix.net,all
+HOST-SUFFIX,sora.com,all
+HOST-KEYWORD,chatgpt-async-webps-prod,all
+HOST-KEYWORD,openai,all
+HOST-SUFFIX,chatgpt.site,all
+HOST-SUFFIX,oaistatsig.com,all
+HOST-SUFFIX,openai.org,all
+HOST-SUFFIX,openaifoundation.org,all
+HOST-SUFFIX,openaimerge.com,all
+HOST-SUFFIX,searchgpt.com,all
+
+# OpenAI / Network
+IP-CIDR,199.47.142.0/23,all,no-resolve
+IP-CIDR,24.199.123.28/32,all,no-resolve
+IP-CIDR,64.23.132.171/32,all,no-resolve
+IP6-CIDR,2604:f20::/32,all,no-resolve
+IP-ASN,401518,all,no-resolve
+
+# xAI / Grok
+HOST-SUFFIX,grok.com,all
+HOST-SUFFIX,grok.x.com,all
+HOST-SUFFIX,grokbot.com,all
+HOST-SUFFIX,grokusercontent.com,all
+HOST-SUFFIX,x.ai,all
+
+# Perplexity
+HOST-SUFFIX,perplexity.ai,all
+HOST-SUFFIX,perplexity.com,all
+HOST-SUFFIX,pplx.ai,all
+HOST,ppl-ai-file-upload.s3.amazonaws.com,all
+HOST,pplx-res.cloudinary.com,all
+
+# Poe
+HOST-SUFFIX,poe.com,all
+HOST-SUFFIX,poecdn.net,all
+
+# You.com
+HOST-SUFFIX,you.com,all
+
+# DuckDuckGo AI
+HOST-SUFFIX,duck.ai,all
+
+# Mistral AI
+HOST-SUFFIX,mistral.ai,all
+
+# Meta AI
+HOST,ai.developer.meta.com,all
+HOST,developer.meta.com,all
+HOST,llama.developer.meta.com,all
+HOST-SUFFIX,ai.meta.com,all
+HOST-SUFFIX,aidemos.meta.com,all
+HOST-SUFFIX,llama.com,all
+HOST-SUFFIX,llamameta.net,all
+HOST-SUFFIX,meta.ai,all
+HOST-SUFFIX,metaaiusercontent.com,all
+HOST-SUFFIX,metaaivm.com,all
+
+# Character AI
+HOST-SUFFIX,character.ai,all
+
+# Inflection AI
+HOST-SUFFIX,inflection.ai,all
+HOST-SUFFIX,pi.ai,all
+
+# Cohere
+HOST-SUFFIX,cohere.ai,all
+HOST-SUFFIX,cohere.com,all
+
+# OpenRouter
+HOST-SUFFIX,openrouter.ai,all
+
+# Together AI
+HOST-SUFFIX,together.ai,all
+HOST-SUFFIX,together.xyz,all
+
+# Fireworks AI
+HOST-SUFFIX,fireworks.ai,all
+
+# Replicate
+HOST-SUFFIX,replicate.com,all
+HOST-SUFFIX,replicate.delivery,all
+HOST-SUFFIX,replicateassets.com,all
+
+# Hugging Face
+HOST-SUFFIX,huggingface.co,all
+HOST-SUFFIX,hf.co,all
+HOST-SUFFIX,hf.space,all
+
+# DeepInfra
+HOST-SUFFIX,deepinfra.com,all
+
+# Groq
+HOST-SUFFIX,groq.com,all
+
+# Cerebras
+HOST-SUFFIX,cerebras.ai,all
+
+# Novita AI
+HOST-SUFFIX,novita.ai,all
+
+# NVIDIA NIM
+HOST,build.nvidia.com,all
+HOST,integrate.api.nvidia.com,all
+
+# Cloudflare AI
+HOST-SUFFIX,ai.cloudflare.com,all
+
+# fal.ai
+HOST-SUFFIX,fal.ai,all
+HOST-SUFFIX,fal.media,all
+HOST-SUFFIX,fal.run,all
+HOST-SUFFIX,falrun.com,all
+
+# AI Gateway
+HOST,ai-gateway.vercel.sh,all
+
+# Voyage AI
+HOST-SUFFIX,voyageai.com,all
+
+# Ollama
+HOST-SUFFIX,ollama.com,all
+
+# LM Studio
+HOST-SUFFIX,lmstudio.ai,all
+
+# Artificial Analysis
+HOST-SUFFIX,artificialanalysis.ai,all
+
+# Cursor
+HOST-SUFFIX,cursor-cdn.com,all
+HOST-SUFFIX,cursor.com,all
+HOST-SUFFIX,cursor.sh,all
+HOST-SUFFIX,cursorapi.com,all
+HOST-SUFFIX,cursorvm.com,all
+
+# GitHub Copilot
+HOST,copilot-reports.github.com,all
+HOST,copilot-telemetry.githubusercontent.com,all
+HOST,sydney.bing.com,all
+HOST-SUFFIX,copilot.cloud.microsoft,all
+HOST-SUFFIX,copilot.com,all
+HOST-SUFFIX,copilot.microsoft.com,all
+HOST-SUFFIX,githubcopilot.com,all
+
+# Windsurf / Codeium
+HOST-SUFFIX,codeium.com,all
+HOST-SUFFIX,codeiumdata.com,all
+HOST-SUFFIX,windsurf.build,all
+HOST-SUFFIX,windsurf.com,all
+
+# Replit
+HOST-SUFFIX,repl.co,all
+HOST-SUFFIX,repl.it,all
+HOST-SUFFIX,replit.app,all
+HOST-SUFFIX,replit.com,all
+HOST-SUFFIX,replit.dev,all
+
+# Sourcegraph
+HOST-SUFFIX,ampcode.com,all
+HOST-SUFFIX,ampworkers.com,all
+HOST-SUFFIX,cody.dev,all
+HOST-SUFFIX,sourcegraph.com,all
+
+# CodeRabbit
+HOST-SUFFIX,coderabbit.ai,all
+
+# Cline
+HOST-SUFFIX,cline.bot,all
+
+# Continue
+HOST-SUFFIX,continue.dev,all
+
+# CrewAI
+HOST-SUFFIX,crewai.com,all
+
+# LangChain
+HOST-SUFFIX,langchain.com,all
+
+# Devin
+HOST-SUFFIX,devin.ai,all
+HOST-SUFFIX,deepwiki.com,all
+
+# Amazon Q Developer
+HOST,aws-language-servers.us-east-1.amazonaws.com,all
+HOST,aws-toolkit-language-servers.amazonaws.com,all
+HOST,codewhisperer.us-east-1.amazonaws.com,all
+HOST,q-developer-integration.us-east-1.api.aws,all
+HOST-SUFFIX,q.us-east-1.amazonaws.com,all
+HOST-SUFFIX,q.eu-central-1.amazonaws.com,all
+
+# JetBrains AI
+HOST-SUFFIX,grazie.ai,all
+HOST-SUFFIX,grazie.aws.intellij.net,all
+HOST-SUFFIX,jetbrains.ai,all
+
+# Tabnine
+HOST-SUFFIX,tabnine.com,all
+
+# Kiro
+HOST-SUFFIX,kiro.dev,all
+
+# Bolt.new
+HOST-SUFFIX,bolt.new,all
+
+# Lovable
+HOST-SUFFIX,lovable.dev,all
+
+# v0
+HOST-SUFFIX,v0.app,all
+HOST-SUFFIX,v0.dev,all
+
+# Zed
+HOST-SUFFIX,zed.dev,all
+
+# OpenCode
+HOST-SUFFIX,opencode.ai,all
+
+# Kilo
+HOST-SUFFIX,kilo.ai,all
+HOST-SUFFIX,kilo.codes,all
+
+# Midjourney
+HOST-SUFFIX,midjourney.com,all
+
+# Adobe Firefly
+HOST-SUFFIX,firefly.adobe.com,all
+HOST-SUFFIX,firefly.adobe.io,all
+
+# Stability AI
+HOST-SUFFIX,stability.ai,all
+HOST-SUFFIX,stableaudio.com,all
+
+# Black Forest Labs / FLUX
+HOST-SUFFIX,bfl.ai,all
+
+# Ideogram
+HOST-SUFFIX,ideogram.ai,all
+
+# Leonardo AI
+HOST-SUFFIX,leonardo.ai,all
+
+# Recraft
+HOST-SUFFIX,recraft.ai,all
+
+# Civitai
+HOST-SUFFIX,civitai.com,all
+
+# Luma AI
+HOST-SUFFIX,cdn-luma.com,all
+HOST-SUFFIX,lumalabs.ai,all
+
+# Runway
+HOST-SUFFIX,runway.com,all
+HOST-SUFFIX,runwayml.com,all
+HOST,dnznrvs05pmza.cloudfront.net,all
+HOST,runway-static-assets.s3.amazonaws.com,all
+
+# Pika
+HOST-SUFFIX,pika.art,all
+
+# PixVerse
+HOST-SUFFIX,pixverse.ai,all
+
+# Krea
+HOST-SUFFIX,krea.ai,all
+
+# Higgsfield
+HOST,images.higgs.ai,all
+HOST-SUFFIX,higgsfield.ai,all
+
+# Magnific
+HOST-SUFFIX,magnific.ai,all
+HOST-SUFFIX,magnific.com,all
+
+# OpenArt
+HOST-SUFFIX,openart.ai,all
+
+# ClipDrop
+HOST-SUFFIX,clipdrop.co,all
+
+# HeyGen
+HOST-SUFFIX,heygen.ai,all
+HOST-SUFFIX,heygen.com,all
+
+# Synthesia
+HOST-SUFFIX,synthesia.io,all
+
+# DomoAI
+HOST-SUFFIX,domoai.app,all
+HOST-SUFFIX,domoai.com,all
+
+# Tripo
+HOST-SUFFIX,tripo3d.ai,all
+
+# Viggle
+HOST-SUFFIX,viggle.ai,all
+
+# LTX Studio
+HOST-SUFFIX,ltx.io,all
+HOST-SUFFIX,ltx.studio,all
+
+# OpenClaw
+HOST-SUFFIX,openclaw.ai,all
+HOST-SUFFIX,clawhub.ai,all
+HOST,clawhub.com,all
+HOST,www.clawhub.com,all
+
+# Gamma
+HOST-SUFFIX,gamma.app,all
+
+# Genspark
+HOST-SUFFIX,genspark.ai,all
+
+# Manus
+HOST-SUFFIX,manus.im,all
+HOST-SUFFIX,manuscdn.com,all
+
+# Dia Browser
+HOST-SUFFIX,diabrowser.com,all
+HOST-SUFFIX,diabrowser.engineering,all
+
+# ElevenLabs
+HOST-SUFFIX,elevenlabs.com,all
+HOST-SUFFIX,elevenlabs.io,all
+HOST-SUFFIX,elevenlabsusercontent.com,all
+HOST-SUFFIX,elevenmusic.io,all
+
+# Fish Audio
+HOST-SUFFIX,fish.audio,all
+
+# Cartesia
+HOST-SUFFIX,cartesia.ai,all
+
+# Deepgram
+HOST-SUFFIX,deepgram.com,all
+
+# Speechify
+HOST-SUFFIX,speechify.ai,all
+HOST-SUFFIX,speechify.com,all
+HOST,us-central1-speechifymobile.cloudfunctions.net,all
+
+# Murf AI
+HOST-SUFFIX,murf.ai,all
+
+# Typecast
+HOST-SUFFIX,typecast.ai,all
+
+# Beatoven
+HOST-SUFFIX,beatoven.ai,all
+
+# Suno
+HOST-SUFFIX,suno.ai,all
+HOST-SUFFIX,suno.com,all
+
+# Udio
+HOST-SUFFIX,udio.com,all
+
+# SOUNDRAW
+HOST-SUFFIX,soundraw.io,all
+
+# Loudly
+HOST-SUFFIX,loudly.com,all
+
+# MusicGPT
+HOST-SUFFIX,musicgpt.com,all
+
+# Riffusion
+HOST-SUFFIX,riffusion.com,all
+
+# Descript
+HOST-SUFFIX,descript.com,all
+
+# Otter.ai
+HOST-SUFFIX,otter.ai,all
+
+# Grammarly
+HOST-SUFFIX,grammarly.com,all
+
+# Jasper
+HOST-SUFFIX,jasper.ai,all
+
+# NovelAI
+HOST-SUFFIX,novelai.net,all
+
+# NoteGPT
+HOST-SUFFIX,notegpt.io,all
+HOST-SUFFIX,notegpt.jp,all
+
+# Rask AI
+HOST-SUFFIX,rask.ai,all
+
+# InVideo
+HOST-SUFFIX,invideo.io,all
+
+# Vidnoz
+HOST-SUFFIX,vidnoz.com,all
+
+# YouMind
+HOST-SUFFIX,youmind.ai,all
+HOST-SUFFIX,youmind.com,all
+HOST-SUFFIX,youmind.site,all
+
+# OpenAI Authentication
+HOST,cdn.workos.com,all
+HOST,client-api.arkoselabs.com,all
+HOST,forwarder.workos.com,all
+HOST,frontend-apps-multi-region.workos.com,all
+HOST,images.workoscdn.com,all
+HOST,openai-api.arkoselabs.com,all
+HOST,setup.workos.com,all
+HOST,workos.imgix.net,all
+
+# OpenAI Third-Party
+HOST,api.statsig.com,all
+HOST,browser-intake-datadoghq.com,all
+HOST,js.stripe.com,all
+HOST,o207216.ingest.sentry.io,all
+HOST,o207216.ingest.us.sentry.io,all
+HOST,o33249.ingest.sentry.io,all
+HOST,o33249.ingest.us.sentry.io,all
+HOST,openaiassets.blob.core.windows.net,all
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,all
+HOST,openaicomproductionae4b.blob.core.windows.net,all
+HOST,production-openaicom-storage.azureedge.net,all
+HOST,rum.browser-intake-datadoghq.com,all
+HOST-SUFFIX,host.livekit.cloud,all
+HOST-SUFFIX,turn.livekit.cloud,all
