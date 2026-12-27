@@ -1,0 +1,449 @@
+# Converted from Volga-Vodka/ios_rule_script/rule/AI.list
+# Loon rule set; replace policy name AI if your policy group uses another name.
+# Original HOST -> DOMAIN; HOST-SUFFIX -> DOMAIN-SUFFIX; HOST-KEYWORD -> DOMAIN-KEYWORD; IP6-CIDR -> IP-CIDR6.
+
+# Anthropic / Claude
+DOMAIN-SUFFIX,anthropic.com,AI
+DOMAIN-SUFFIX,claude.ai,AI
+DOMAIN-SUFFIX,claude.app,AI
+DOMAIN-SUFFIX,claude.com,AI
+DOMAIN-SUFFIX,claude.new,AI
+DOMAIN-SUFFIX,claude.site,AI
+DOMAIN-SUFFIX,claudeusercontent.com,AI
+DOMAIN-SUFFIX,ant.dev,AI
+DOMAIN-SUFFIX,modelcontextprotocol.com,AI
+DOMAIN-SUFFIX,modelcontextprotocol.io,AI
+# Google AI / Gemini / NotebookLM
+DOMAIN-SUFFIX,ai.google.dev,AI
+DOMAIN-SUFFIX,ai.studio,AI
+DOMAIN-SUFFIX,aistudio.google.com,AI
+DOMAIN-SUFFIX,bard.google.com,AI
+DOMAIN-SUFFIX,deepmind.com,AI
+DOMAIN-SUFFIX,deepmind.google,AI
+DOMAIN-SUFFIX,gemini.google,AI
+DOMAIN-SUFFIX,gemini.google.com,AI
+DOMAIN-SUFFIX,generativeai.google,AI
+DOMAIN-SUFFIX,generativelanguage.googleapis.com,AI
+DOMAIN-SUFFIX,notebooklm.google,AI
+DOMAIN-SUFFIX,notebooklm.google.com,AI
+DOMAIN-SUFFIX,gemini.gstatic.com,AI
+DOMAIN-SUFFIX,ai.dev,AI
+# OpenAI / ChatGPT / Sora
+DOMAIN-SUFFIX,ai.com,AI
+DOMAIN-SUFFIX,chat.com,AI
+DOMAIN-SUFFIX,chatgpt.com,AI
+DOMAIN-SUFFIX,chatgpt.livekit.cloud,AI
+DOMAIN-SUFFIX,oaistatic.com,AI
+DOMAIN-SUFFIX,oaiusercontent.com,AI
+DOMAIN-SUFFIX,openai.com,AI
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net,AI
+DOMAIN-SUFFIX,openaicom.imgix.net,AI
+DOMAIN-SUFFIX,sora.com,AI
+DOMAIN-KEYWORD,chatgpt-async-webps-prod,AI
+DOMAIN-KEYWORD,openai,AI
+DOMAIN-SUFFIX,chatgpt.site,AI
+DOMAIN-SUFFIX,oaistatsig.com,AI
+DOMAIN-SUFFIX,openai.org,AI
+DOMAIN-SUFFIX,openaifoundation.org,AI
+DOMAIN-SUFFIX,openaimerge.com,AI
+DOMAIN-SUFFIX,searchgpt.com,AI
+# OpenAI / Network
+IP-CIDR,199.47.142.0/23,AI,no-resolve
+IP-CIDR,24.199.123.28/32,AI,no-resolve
+IP-CIDR,64.23.132.171/32,AI,no-resolve
+IP-CIDR6,2604:f20::/32,AI,no-resolve
+IP-ASN,401518,AI,no-resolve
+
+# xAI / Grok
+DOMAIN-SUFFIX,grok.com,AI
+DOMAIN-SUFFIX,grok.x.com,AI
+DOMAIN-SUFFIX,grokbot.com,AI
+DOMAIN-SUFFIX,grokusercontent.com,AI
+DOMAIN-SUFFIX,x.ai,AI
+# Perplexity
+DOMAIN-SUFFIX,perplexity.ai,AI
+DOMAIN-SUFFIX,perplexity.com,AI
+DOMAIN-SUFFIX,pplx.ai,AI
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com,AI
+DOMAIN,pplx-res.cloudinary.com,AI
+
+# Poe
+DOMAIN-SUFFIX,poe.com,AI
+DOMAIN-SUFFIX,poecdn.net,AI
+
+# You.com
+DOMAIN-SUFFIX,you.com,AI
+
+# DuckDuckGo AI
+DOMAIN-SUFFIX,duck.ai,AI
+
+# Mistral AI
+DOMAIN-SUFFIX,mistral.ai,AI
+# Meta AI
+DOMAIN,ai.developer.meta.com,AI
+DOMAIN,developer.meta.com,AI
+DOMAIN,llama.developer.meta.com,AI
+DOMAIN-SUFFIX,ai.meta.com,AI
+DOMAIN-SUFFIX,aidemos.meta.com,AI
+DOMAIN-SUFFIX,llama.com,AI
+DOMAIN-SUFFIX,llamameta.net,AI
+DOMAIN-SUFFIX,meta.ai,AI
+DOMAIN-SUFFIX,metaaiusercontent.com,AI
+DOMAIN-SUFFIX,metaaivm.com,AI
+
+# Character AI
+DOMAIN-SUFFIX,character.ai,AI
+
+# Inflection AI
+DOMAIN-SUFFIX,inflection.ai,AI
+DOMAIN-SUFFIX,pi.ai,AI
+
+# Cohere
+DOMAIN-SUFFIX,cohere.ai,AI
+DOMAIN-SUFFIX,cohere.com,AI
+# OpenRouter
+DOMAIN-SUFFIX,openrouter.ai,AI
+
+# Together AI
+DOMAIN-SUFFIX,together.ai,AI
+DOMAIN-SUFFIX,together.xyz,AI
+
+# Fireworks AI
+DOMAIN-SUFFIX,fireworks.ai,AI
+
+# Replicate
+DOMAIN-SUFFIX,replicate.com,AI
+DOMAIN-SUFFIX,replicate.delivery,AI
+DOMAIN-SUFFIX,replicateassets.com,AI
+
+# Hugging Face
+DOMAIN-SUFFIX,huggingface.co,AI
+DOMAIN-SUFFIX,hf.co,AI
+DOMAIN-SUFFIX,hf.space,AI
+
+# DeepInfra
+DOMAIN-SUFFIX,deepinfra.com,AI
+
+# Groq
+DOMAIN-SUFFIX,groq.com,AI
+
+# Cerebras
+DOMAIN-SUFFIX,cerebras.ai,AI
+# Novita AI
+DOMAIN-SUFFIX,novita.ai,AI
+
+# NVIDIA NIM
+DOMAIN,build.nvidia.com,AI
+DOMAIN,integrate.api.nvidia.com,AI
+
+# Cloudflare AI
+DOMAIN-SUFFIX,ai.cloudflare.com,AI
+
+# fal.ai
+DOMAIN-SUFFIX,fal.ai,AI
+DOMAIN-SUFFIX,fal.media,AI
+DOMAIN-SUFFIX,fal.run,AI
+DOMAIN-SUFFIX,falrun.com,AI
+
+# AI Gateway
+DOMAIN,ai-gateway.vercel.sh,AI
+
+# Voyage AI
+DOMAIN-SUFFIX,voyageai.com,AI
+
+# Ollama
+DOMAIN-SUFFIX,ollama.com,AI
+
+# LM Studio
+DOMAIN-SUFFIX,lmstudio.ai,AI
+
+# Artificial Analysis
+DOMAIN-SUFFIX,artificialanalysis.ai,AI
+# Cursor
+DOMAIN-SUFFIX,cursor-cdn.com,AI
+DOMAIN-SUFFIX,cursor.com,AI
+DOMAIN-SUFFIX,cursor.sh,AI
+DOMAIN-SUFFIX,cursorapi.com,AI
+DOMAIN-SUFFIX,cursorvm.com,AI
+
+# GitHub Copilot
+DOMAIN,copilot-reports.github.com,AI
+DOMAIN,copilot-telemetry.githubusercontent.com,AI
+DOMAIN,sydney.bing.com,AI
+DOMAIN-SUFFIX,copilot.cloud.microsoft,AI
+DOMAIN-SUFFIX,copilot.com,AI
+DOMAIN-SUFFIX,copilot.microsoft.com,AI
+DOMAIN-SUFFIX,githubcopilot.com,AI
+# Windsurf / Codeium
+DOMAIN-SUFFIX,codeium.com,AI
+DOMAIN-SUFFIX,codeiumdata.com,AI
+DOMAIN-SUFFIX,windsurf.build,AI
+DOMAIN-SUFFIX,windsurf.com,AI
+
+# Replit
+DOMAIN-SUFFIX,repl.co,AI
+DOMAIN-SUFFIX,repl.it,AI
+DOMAIN-SUFFIX,replit.app,AI
+DOMAIN-SUFFIX,replit.com,AI
+DOMAIN-SUFFIX,replit.dev,AI
+
+# Sourcegraph
+DOMAIN-SUFFIX,ampcode.com,AI
+DOMAIN-SUFFIX,ampworkers.com,AI
+DOMAIN-SUFFIX,cody.dev,AI
+DOMAIN-SUFFIX,sourcegraph.com,AI
+
+# CodeRabbit
+DOMAIN-SUFFIX,coderabbit.ai,AI
+
+# Cline
+DOMAIN-SUFFIX,cline.bot,AI
+# Continue
+DOMAIN-SUFFIX,continue.dev,AI
+
+# CrewAI
+DOMAIN-SUFFIX,crewai.com,AI
+
+# LangChain
+DOMAIN-SUFFIX,langchain.com,AI
+
+# Devin
+DOMAIN-SUFFIX,devin.ai,AI
+DOMAIN-SUFFIX,deepwiki.com,AI
+
+# Amazon Q Developer
+DOMAIN,aws-language-servers.us-east-1.amazonaws.com,AI
+DOMAIN,aws-toolkit-language-servers.amazonaws.com,AI
+DOMAIN,codewhisperer.us-east-1.amazonaws.com,AI
+DOMAIN,q-developer-integration.us-east-1.api.aws,AI
+DOMAIN-SUFFIX,q.us-east-1.amazonaws.com,AI
+DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com,AI
+# JetBrains AI
+DOMAIN-SUFFIX,grazie.ai,AI
+DOMAIN-SUFFIX,grazie.aws.intellij.net,AI
+DOMAIN-SUFFIX,jetbrains.ai,AI
+
+# Tabnine
+DOMAIN-SUFFIX,tabnine.com,AI
+
+# Kiro
+DOMAIN-SUFFIX,kiro.dev,AI
+
+# Bolt.new
+DOMAIN-SUFFIX,bolt.new,AI
+
+# Lovable
+DOMAIN-SUFFIX,lovable.dev,AI
+
+# v0
+DOMAIN-SUFFIX,v0.app,AI
+DOMAIN-SUFFIX,v0.dev,AI
+
+# Zed
+DOMAIN-SUFFIX,zed.dev,AI
+
+# OpenCode
+DOMAIN-SUFFIX,opencode.ai,AI
+
+# Kilo
+DOMAIN-SUFFIX,kilo.ai,AI
+DOMAIN-SUFFIX,kilo.codes,AI
+
+# Midjourney
+DOMAIN-SUFFIX,midjourney.com,AI
+# Adobe Firefly
+DOMAIN-SUFFIX,firefly.adobe.com,AI
+DOMAIN-SUFFIX,firefly.adobe.io,AI
+
+# Stability AI
+DOMAIN-SUFFIX,stability.ai,AI
+DOMAIN-SUFFIX,stableaudio.com,AI
+
+# Black Forest Labs / FLUX
+DOMAIN-SUFFIX,bfl.ai,AI
+
+# Ideogram
+DOMAIN-SUFFIX,ideogram.ai,AI
+
+# Leonardo AI
+DOMAIN-SUFFIX,leonardo.ai,AI
+
+# Recraft
+DOMAIN-SUFFIX,recraft.ai,AI
+
+# Civitai
+DOMAIN-SUFFIX,civitai.com,AI
+
+# Luma AI
+DOMAIN-SUFFIX,cdn-luma.com,AI
+DOMAIN-SUFFIX,lumalabs.ai,AI
+# Runway
+DOMAIN-SUFFIX,runway.com,AI
+DOMAIN-SUFFIX,runwayml.com,AI
+DOMAIN,dnznrvs05pmza.cloudfront.net,AI
+DOMAIN,runway-static-assets.s3.amazonaws.com,AI
+
+# Pika
+DOMAIN-SUFFIX,pika.art,AI
+
+# PixVerse
+DOMAIN-SUFFIX,pixverse.ai,AI
+
+# Krea
+DOMAIN-SUFFIX,krea.ai,AI
+
+# Higgsfield
+DOMAIN,images.higgs.ai,AI
+DOMAIN-SUFFIX,higgsfield.ai,AI
+
+# Magnific
+DOMAIN-SUFFIX,magnific.ai,AI
+DOMAIN-SUFFIX,magnific.com,AI
+
+# OpenArt
+DOMAIN-SUFFIX,openart.ai,AI
+
+# ClipDrop
+DOMAIN-SUFFIX,clipdrop.co,AI
+# HeyGen
+DOMAIN-SUFFIX,heygen.ai,AI
+DOMAIN-SUFFIX,heygen.com,AI
+
+# Synthesia
+DOMAIN-SUFFIX,synthesia.io,AI
+
+# DomoAI
+DOMAIN-SUFFIX,domoai.app,AI
+DOMAIN-SUFFIX,domoai.com,AI
+
+# Tripo
+DOMAIN-SUFFIX,tripo3d.ai,AI
+
+# Viggle
+DOMAIN-SUFFIX,viggle.ai,AI
+
+# LTX Studio
+DOMAIN-SUFFIX,ltx.io,AI
+DOMAIN-SUFFIX,ltx.studio,AI
+
+# OpenClaw
+DOMAIN-SUFFIX,openclaw.ai,AI
+DOMAIN-SUFFIX,clawhub.ai,AI
+DOMAIN,clawhub.com,AI
+DOMAIN,www.clawhub.com,AI
+
+# Gamma
+DOMAIN-SUFFIX,gamma.app,AI
+
+# Genspark
+DOMAIN-SUFFIX,genspark.ai,AI
+# Manus
+DOMAIN-SUFFIX,manus.im,AI
+DOMAIN-SUFFIX,manuscdn.com,AI
+
+# Dia Browser
+DOMAIN-SUFFIX,diabrowser.com,AI
+DOMAIN-SUFFIX,diabrowser.engineering,AI
+
+# ElevenLabs
+DOMAIN-SUFFIX,elevenlabs.com,AI
+DOMAIN-SUFFIX,elevenlabs.io,AI
+DOMAIN-SUFFIX,elevenlabsusercontent.com,AI
+DOMAIN-SUFFIX,elevenmusic.io,AI
+
+# Fish Audio
+DOMAIN-SUFFIX,fish.audio,AI
+
+# Cartesia
+DOMAIN-SUFFIX,cartesia.ai,AI
+
+# Deepgram
+DOMAIN-SUFFIX,deepgram.com,AI
+# Speechify
+DOMAIN-SUFFIX,speechify.ai,AI
+DOMAIN-SUFFIX,speechify.com,AI
+DOMAIN,us-central1-speechifymobile.cloudfunctions.net,AI
+
+# Murf AI
+DOMAIN-SUFFIX,murf.ai,AI
+
+# Typecast
+DOMAIN-SUFFIX,typecast.ai,AI
+
+# Beatoven
+DOMAIN-SUFFIX,beatoven.ai,AI
+
+# Suno
+DOMAIN-SUFFIX,suno.ai,AI
+DOMAIN-SUFFIX,suno.com,AI
+
+# Udio
+DOMAIN-SUFFIX,udio.com,AI
+
+# SOUNDRAW
+DOMAIN-SUFFIX,soundraw.io,AI
+
+# Loudly
+DOMAIN-SUFFIX,loudly.com,AI
+
+# MusicGPT
+DOMAIN-SUFFIX,musicgpt.com,AI
+
+# Riffusion
+DOMAIN-SUFFIX,riffusion.com,AI
+# Descript
+DOMAIN-SUFFIX,descript.com,AI
+
+# Otter.ai
+DOMAIN-SUFFIX,otter.ai,AI
+
+# Grammarly
+DOMAIN-SUFFIX,grammarly.com,AI
+
+# Jasper
+DOMAIN-SUFFIX,jasper.ai,AI
+
+# NovelAI
+DOMAIN-SUFFIX,novelai.net,AI
+
+# NoteGPT
+DOMAIN-SUFFIX,notegpt.io,AI
+DOMAIN-SUFFIX,notegpt.jp,AI
+
+# Rask AI
+DOMAIN-SUFFIX,rask.ai,AI
+
+# InVideo
+DOMAIN-SUFFIX,invideo.io,AI
+
+# Vidnoz
+DOMAIN-SUFFIX,vidnoz.com,AI
+
+# YouMind
+DOMAIN-SUFFIX,youmind.ai,AI
+DOMAIN-SUFFIX,youmind.com,AI
+DOMAIN-SUFFIX,youmind.site,AI
+# OpenAI Authentication
+DOMAIN,cdn.workos.com,AI
+DOMAIN,client-api.arkoselabs.com,AI
+DOMAIN,forwarder.workos.com,AI
+DOMAIN,frontend-apps-multi-region.workos.com,AI
+DOMAIN,images.workoscdn.com,AI
+DOMAIN,openai-api.arkoselabs.com,AI
+DOMAIN,setup.workos.com,AI
+DOMAIN,workos.imgix.net,AI
+# OpenAI Third-Party
+DOMAIN,api.statsig.com,AI
+DOMAIN,browser-intake-datadoghq.com,AI
+DOMAIN,js.stripe.com,AI
+DOMAIN,o207216.ingest.sentry.io,AI
+DOMAIN,o207216.ingest.us.sentry.io,AI
+DOMAIN,o33249.ingest.sentry.io,AI
+DOMAIN,o33249.ingest.us.sentry.io,AI
+DOMAIN,openaiassets.blob.core.windows.net,AI
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI
+DOMAIN,openaicomproductionae4b.blob.core.windows.net,AI
+DOMAIN,production-openaicom-storage.azureedge.net,AI
+DOMAIN,rum.browser-intake-datadoghq.com,AI
+DOMAIN-SUFFIX,host.livekit.cloud,AI
+DOMAIN-SUFFIX,turn.livekit.cloud,AI
